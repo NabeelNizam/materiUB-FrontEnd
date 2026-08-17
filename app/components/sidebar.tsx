@@ -13,7 +13,7 @@ const menuSidebar = [
     id: 1,
     icons: "mug-hot",
     label: "drink",
-    path: "/",
+    path: "/drinks",
   },
   {
     id: 2,
@@ -27,9 +27,9 @@ export function Sidebar() {
   return (
     <aside className="w-64 bg-white border-solid border-gray-200 min-h-screen flex flex-col justify-between sticky top-0 shadow-xl">
       <div className="p-6">
-        <div className="mb-10 flex flex-row items-center justify-between">
+        <div className="mb-10 flex flex-col items-center gap-2">
           <Image src="/vocafe.png" alt="logo" width={100} height={100} className="" />
-          <h1 className="text-2xl font-bold text-gray-800 tracking-tight">Vocafe.</h1>
+          <h1 className="text-2xl font-bold text-gray-800 tracking-tight">Vocafe</h1>
         </div>
 
         <nav className="flex flex-col gap-4">

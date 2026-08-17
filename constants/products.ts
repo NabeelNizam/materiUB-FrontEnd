@@ -50,7 +50,7 @@ export const products: ProductItem[] = [
     description: "Kentang goreng renyah dengan aroma truffle oil dan keju parmesan.",
     price: 25000,
     category: "food",
-    imageUrl: "",
+    imageUrl: "/img/menu/truffle_fries.jpg",
     isAvailable: true,
   },
   {
@@ -60,7 +60,7 @@ export const products: ProductItem[] = [
     description: "Nasi karage ayam dengan saus kari khas Jepang yang kental.",
     price: 45000,
     category: "food",
-    imageUrl: "",
+    imageUrl: "/img/menu/chicken_katsu_curry.jpg",
     isAvailable: true,
   }
 ];

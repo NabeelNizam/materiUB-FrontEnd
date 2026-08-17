@@ -51,7 +51,7 @@ export default function ProductDetail() {
 
       <div className="max-w-4xl mx-auto bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden flex flex-col md:flex-row">
 
-        <div className="md:w-1/2 relative h-[300px] md:h-[500px] bg-gradient-to-tr from-yellow-200 to-yellow-500">
+        <div className="md:w-1/2 relative h-75 md:h-125 bg-linear-to-tr from-yellow-200 to-yellow-500">
           {product.imageUrl ? (
             <Image
               src={product.imageUrl}

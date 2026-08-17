@@ -1,5 +1,16 @@
+import localFont from 'next/font/local';
 import './global.css';
-import { Sidebar } from './components/sidebar';
+
+const satoshi = localFont({
+  src: [
+    {
+      path: '../public/fonts/satoshi/Satoshi-Variable.woff2',
+      weight: '300 900',
+      style: 'normal',
+    },
+  ],
+  variable: '--font-satoshi',
+});
 
 export const metadata = {
   title: "Vocafe",
@@ -12,13 +23,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
-      <body className="flex min-h-screen">
-        <Sidebar />
-        <main className="flex-1 flex flex-col">
-          {children}
-        </main>
+    <html lang="en" className={satoshi.variable}>
+      <body className="min-h-screen bg-gray-50 font-sans">
+        {children}
       </body>
     </html>
   );
 }
+

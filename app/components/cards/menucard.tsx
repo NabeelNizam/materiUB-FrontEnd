@@ -3,12 +3,16 @@ import Link from "next/link";
 import { Badge } from "../ui/badge";
 import { ProductItem } from "@/types";
 
-export function DrinkCard({ product }: { product: ProductItem }) {
+export function MenuCard({ product }: { product: ProductItem }) {
+  const detailPath = product.category === "food"
+    ? `/foods/${product.slug}`
+    : `/drinks/${product.slug}`;
+
   return (
-    <Link href={`/menu/${product.slug}`} className="block h-full">
-      <article className="shadow-smooth flex h-full flex-col overflow-hidden rounded-lg bg-white border border-gray-100 hover:shadow-xl transition-shadow duration-300 w-[240px]">
+    <Link href={detailPath} className="block h-full">
+      <article className="shadow-smooth flex h-full flex-col overflow-hidden rounded-lg bg-white border border-gray-100 hover:shadow-xl transition-shadow duration-300 w-60">
       {product.imageUrl ? (
-        <div className="relative h-[160px]">
+        <div className="relative h-40">
           <Image
             src={product.imageUrl}
             alt={product.name}
@@ -17,7 +21,7 @@ export function DrinkCard({ product }: { product: ProductItem }) {
           />
         </div>
       ) : (
-        <div className="bg-gradient-to-tr from-yellow-200 to-yellow-500 h-[160px] flex items-center justify-center text-white/50 text-xs text-center px-4">
+        <div className="bg-linear-to-tr from-yellow-200 to-yellow-500 h-40 flex items-center justify-center text-white/50 text-xs text-center px-4">
           {product.name}
         </div>
       )}
